@@ -156,54 +156,162 @@ ARTS: dict[str, ArtSpec] = {
         secondary_rgb=(34, 197, 94),    # Venom Green #22C55E
         glow_strength=0.62,
     ),
+    # ── New Expansion Plates (17–23) from Potter/new images/ ─────────────────
+    "hedwig_letter": ArtSpec(
+        key="hedwig_letter",
+        filename="new images/HaAqWymXEAAZ_2T.jpg",
+        plate_slug="17-hedwig-hogwarts-letter",
+        nameplate="HEDWIG",
+        subtitle="THE HOGWARTS LETTER",
+        primary_rgb=(56, 189, 248),     # Starlight Sapphire #38BDF8
+        secondary_rgb=(251, 191, 36),   # Crescent Moon Gold #FBBF24
+        glow_strength=0.60,
+    ),
+    "dobby": ArtSpec(
+        key="dobby",
+        filename="new images/HaAqXaOWQAE4BQF.jpg",
+        plate_slug="18-dobby-the-free-elf",
+        nameplate="DOBBY",
+        subtitle="A FREE ELF",
+        primary_rgb=(251, 191, 36),     # Warm Key & Parchment Gold #FBBF24
+        secondary_rgb=(16, 185, 129),   # Emerald Eyes #10B981
+        glow_strength=0.58,
+    ),
+    "luna_hare": ArtSpec(
+        key="luna_hare",
+        filename="new images/HaAqYa9X0AAaoqy.jpg",
+        plate_slug="19-luna-lovegood-hare-patronus",
+        nameplate="LUNA LOVEGOOD",
+        subtitle="SPECTRESPECS & HARE PATRONUS",
+        primary_rgb=(56, 189, 248),     # Hare Patronus Blue #38BDF8
+        secondary_rgb=(244, 114, 182),  # Spectrespecs Rose #F472B6
+        glow_strength=0.58,
+    ),
+    "burrow": ArtSpec(
+        key="burrow",
+        filename="new images/HaAqYbpWMAANQ9E.jpg",
+        plate_slug="20-the-burrow",
+        nameplate="THE BURROW",
+        subtitle="HOME OF THE WEASLEYS",
+        primary_rgb=(245, 158, 11),     # Golden Wheat & Sunset Amber #F59E0B
+        secondary_rgb=(239, 68, 68),    # Sunset Hearth Crimson #EF4444
+        glow_strength=0.58,
+    ),
+    "hogsmeade": ArtSpec(
+        key="hogsmeade",
+        filename="new images/HaAqYW3XcAA5AAw.jpg",
+        plate_slug="21-winter-in-hogsmeade",
+        nameplate="HOGSMEADE",
+        subtitle="WINTER WITH THE GOLDEN TRIO",
+        primary_rgb=(56, 189, 248),     # Winter Night Sapphire #38BDF8
+        secondary_rgb=(251, 191, 36),   # Shopfront Lantern Gold #FBBF24
+        glow_strength=0.58,
+    ),
+    "ford_anglia": ArtSpec(
+        key="ford_anglia",
+        filename="new images/HaAqYZpXAAAub-L.jpg",
+        plate_slug="22-flying-ford-anglia",
+        nameplate="THE FORD ANGLIA",
+        subtitle="ABOVE THE HOGWARTS EXPRESS",
+        primary_rgb=(56, 189, 248),     # Midnight Starlight Blue #38BDF8
+        secondary_rgb=(251, 191, 36),   # Crescent Moon Gold #FBBF24
+        glow_strength=0.60,
+    ),
+    "yule_ball": ArtSpec(
+        key="yule_ball",
+        filename="new images/HaAqZHoXgAAsZ-T.jpg",
+        plate_slug="23-hermione-yule-ball",
+        nameplate="HERMIONE GRANGER",
+        subtitle="THE YULE BALL",
+        primary_rgb=(236, 72, 153),     # Yule Ball Rose #EC4899
+        secondary_rgb=(56, 189, 248),   # Crystal Snowflake Ice Blue #38BDF8
+        glow_strength=0.58,
+    ),
 }
 
-SOLO_ORDER = [
-    "patronus",
-    "hogwarts",
-    "dumbledore",
-    "hermione",
-    "quidditch",
-    "hagrid",
-    "express",
-    "luna",
-    "sirius",
-    "basilisk",
-    "voldemort",
+SOLO_PLATES: list[tuple[int, str]] = [
+    (1, "patronus"),
+    (2, "hogwarts"),
+    (3, "dumbledore"),
+    (4, "hermione"),
+    (5, "quidditch"),
+    (6, "hagrid"),
+    (7, "express"),
+    (8, "luna"),
+    (9, "sirius"),
+    (10, "basilisk"),
+    (11, "voldemort"),
+    (17, "hedwig_letter"),
+    (18, "dobby"),
+    (19, "luna_hare"),
+    (20, "burrow"),
+    (21, "hogsmeade"),
+    (22, "ford_anglia"),
+    (23, "yule_ball"),
 ]
 
-ROMAN_NUMERALS = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI"]
+ROMAN_MAP: dict[int, str] = {
+    1: "I", 2: "II", 3: "III", 4: "IV", 5: "V", 6: "VI", 7: "VII", 8: "VIII",
+    9: "IX", 10: "X", 11: "XI", 17: "XVII", 18: "XVIII", 19: "XIX", 20: "XX",
+    21: "XXI", 22: "XXII", 23: "XXIII",
+}
 
 COLLAGES = [
     {
+        "num": 12,
         "slug": "12-light-and-dark",
         "title": "LIGHT & DARK",
         "subtitle": "PATRONUS SAPPHIRE  •  DARK MARK EMERALD",
         "keys": ["patronus", "voldemort"],
     },
     {
+        "num": 13,
         "slug": "13-wizards-and-legends",
         "title": "WIZARDS & LEGENDS",
         "subtitle": "THE BOY WHO LIVED  •  THE HEADMASTER  •  THE BRIGHTEST WITCH",
         "keys": ["quidditch", "dumbledore", "hermione"],
     },
     {
+        "num": 14,
         "slug": "14-guardians-and-creatures",
         "title": "GUARDIANS & CREATURES",
         "subtitle": "THE THESTRAL  •  PADFOOT OF AZKABAN  •  THE BASILISK",
         "keys": ["luna", "sirius", "basilisk"],
     },
     {
+        "num": 15,
         "slug": "15-the-journey-to-hogwarts",
         "title": "THE JOURNEY TO HOGWARTS",
         "subtitle": "HOGWARTS EXPRESS  •  THE GREAT LAKE  •  KEEPER OF KEYS",
         "keys": ["express", "hogwarts", "hagrid"],
     },
     {
+        "num": 16,
         "slug": "16-phoenix-and-serpent",
         "title": "PHOENIX & SERPENT",
         "subtitle": "ORDER OF THE PHOENIX  •  CHAMBER OF SECRETS",
         "keys": ["dumbledore", "basilisk"],
+    },
+    {
+        "num": 24,
+        "slug": "24-winter-at-hogwarts",
+        "title": "WINTER AT HOGWARTS",
+        "subtitle": "HOGSMEADE VILLAGE  •  THE HOGWARTS LETTER  •  THE YULE BALL",
+        "keys": ["hogsmeade", "hedwig_letter", "yule_ball"],
+    },
+    {
+        "num": 25,
+        "slug": "25-flights-of-magic",
+        "title": "FLIGHTS OF MAGIC",
+        "subtitle": "THE BURROW  •  THE FORD ANGLIA  •  HOGWARTS EXPRESS",
+        "keys": ["burrow", "ford_anglia", "express"],
+    },
+    {
+        "num": 26,
+        "slug": "26-wonder-and-freedom",
+        "title": "WONDER & FREEDOM",
+        "subtitle": "DOBBY THE FREE ELF  •  LUNA & HARE PATRONUS",
+        "keys": ["dobby", "luna_hare"],
     },
 ]
 
@@ -761,7 +869,7 @@ def compose_plate(
             cy=H * 0.495,
             max_width=max_text_w,
             spec=win["spec"],
-            plate_numeral=ROMAN_NUMERALS[solo_index - 1],
+            plate_numeral=ROMAN_MAP[solo_index],
             font_paths=font_paths,
         )
     else:
@@ -825,11 +933,12 @@ def compose_plate(
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Generate 16 Cathedral of Magic 2880x1800 WebP wallpapers")
+    parser = argparse.ArgumentParser(description="Generate 26 Cathedral of Magic 2880x1800 WebP wallpapers")
     parser.add_argument("--source-dir", type=Path, default=Path.home() / "Pictures" / "Potter")
     parser.add_argument("--output-dir", type=Path, required=True)
     parser.add_argument("--preview-dir", type=Path, default=None)
     parser.add_argument("--collages-only", action="store_true")
+    parser.add_argument("--min-plate", type=int, default=1, help="Only generate plates with number >= min-plate")
     args = parser.parse_args()
 
     if not args.source_dir.is_dir():
@@ -849,12 +958,15 @@ def main() -> int:
         "credit": ImageFont.truetype(font_paths["mono"], 13),
     }
 
+    generated = 0
     with tempfile.TemporaryDirectory() as tmp:
         tmp_dir = Path(tmp)
 
-        # Plates 01–11: Solo Cathedral Windows (alternating left/right split layout)
+        # Solo Cathedral Windows (alternating left/right split layout)
         if not args.collages_only:
-            for idx, key in enumerate(SOLO_ORDER, start=1):
+            for plate_num, key in SOLO_PLATES:
+                if plate_num < args.min_plate:
+                    continue
                 sp = ARTS[key]
                 out_file = args.output_dir / f"{sp.plate_slug}.webp"
                 prev_file = (args.preview_dir / f"preview-{sp.plate_slug}.webp") if args.preview_dir else None
@@ -866,13 +978,16 @@ def main() -> int:
                     tmp_dir,
                     fonts,
                     font_paths,
-                    solo_index=idx,
+                    solo_index=plate_num,
                 )
-                side = "LEFT" if idx % 2 == 1 else "RIGHT"
+                generated += 1
+                side = "LEFT" if plate_num % 2 == 1 else "RIGHT"
                 print(f"  [OK] {out_file.name} [{side}] ({out_file.stat().st_size // 1024} KiB) <- {sp.filename}")
 
-        # Plates 12–16: Bonus Cathedral Wall Diptychs & Triptychs
+        # Bonus Cathedral Wall Diptychs & Triptychs
         for col in COLLAGES:
+            if col["num"] < args.min_plate:
+                continue
             sp_list = [ARTS[k] for k in col["keys"]]
             out_file = args.output_dir / f"{col['slug']}.webp"
             prev_file = (args.preview_dir / f"preview-{col['slug']}.webp") if args.preview_dir else None
@@ -887,9 +1002,10 @@ def main() -> int:
                 collage_title=col["title"],
                 collage_subtitle=col["subtitle"],
             )
+            generated += 1
             print(f"  [OK] {out_file.name} ({out_file.stat().st_size // 1024} KiB) <- {[s.filename for s in sp_list]}")
 
-    print(f"Generated {len(SOLO_ORDER) + len(COLLAGES)} native 2880x1800 WebP cathedral wallpapers in {args.output_dir}")
+    print(f"Generated {generated} native 2880x1800 WebP cathedral wallpapers in {args.output_dir}")
     return 0
 
 

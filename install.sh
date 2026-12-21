@@ -51,7 +51,7 @@ for sub in fastfetch ascii; do
   fi
 done
 
-# Copy all 16 native 2880x1800 stained-glass cathedral WebP wallpapers
+# Copy all 26 native 2880x1800 stained-glass cathedral WebP wallpapers
 for img in "$SCRIPT_DIR/backgrounds/"*; do
   [[ -f "$img" ]] && cp "$img" "$THEME_DEST/backgrounds/"
 done

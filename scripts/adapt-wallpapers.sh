@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Regenerate all 16 native 2880x1800 (16:10) CarbonOLED stained-glass cathedral WebP
+# Regenerate all 26 native 2880x1800 (16:10) CarbonOLED stained-glass cathedral WebP
 # wallpapers for "Cathedral of Magic" (`cathedral-of-magic` — A Harry Potter Theme).
 #
 # Usage:
@@ -24,7 +24,7 @@ if ! command -v rsvg-convert >/dev/null 2>&1; then
   exit 1
 fi
 
-echo "==> Generating 16 Cathedral of Magic 2880x1800 stained-glass WebP wallpapers..."
+echo "==> Generating 26 Cathedral of Magic 2880x1800 stained-glass WebP wallpapers..."
 echo "    Source:  $SOURCE_DIR"
 echo "    Output:  $OUTPUT_DIR"
 echo "    Preview: $PREVIEW_DIR"

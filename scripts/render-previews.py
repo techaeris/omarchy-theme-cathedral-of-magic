@@ -543,7 +543,7 @@ def render_launcher_menu_preview(mono_b: str, mono_r: str) -> None:
         ("󰖟", "Chromium Browser",      "Themed Chrome Frame (#050608)",         False),
         ("󰨇", "btop++ System Monitor", "Patronus / Snitch / Emerald Telemetry", False),
         ("󰉋", "Strata File Manager",   "Omarchy Native Palette Sync",           False),
-        ("󰒓", "Omarchy Theme Picker",  "16 Stained-Glass Cathedral Plates",     False),
+        ("󰒓", "Omarchy Theme Picker",  "26 Stained-Glass Cathedral Plates",     False),
         ("󰌾", "Lockscreen Explorer",   "PatronusArch & GreatHallAmber QML",     False),
         ("󰍹", "Screensaver Preview",   "Cathedral of Magic Gothic ASCII",       False),
     ]
@@ -577,7 +577,7 @@ def render_launcher_menu_preview(mono_b: str, mono_r: str) -> None:
 
     menu_items = [
         ("󰏘", "Appearance & Themes",    True),
-        ("󰸉", "Next Wallpaper (16)",    False),
+        ("󰸉", "Next Wallpaper (26)",    False),
         ("󰌾", "Lock Screen (QML)",      False),
         ("󰔎", "Toggle Screensaver",     False),
         ("󰃠", "Display & Night Light",  False),
@@ -599,7 +599,7 @@ def render_launcher_menu_preview(mono_b: str, mono_r: str) -> None:
     draw.rectangle([nx0, ny0 + 10, nx0 + 4, ny1 - 10], fill=(*AMBER, 255))
     draw.text((nx0 + 24, ny0 + 22), "◆  THEME ACTIVATED", font=f_hdr, fill=(*AMBER, 255))
     draw.text((nx0 + 24, ny0 + 52), "Cathedral of Magic (Harry Potter)", font=f_item_b, fill=(*BRIGHT, 255))
-    draw.text((nx0 + 24, ny0 + 80), "16 OLED plates • ElderWand dual cursors", font=f_sub, fill=(*SLATE, 255))
+    draw.text((nx0 + 24, ny0 + 80), "26 OLED plates • ElderWand dual cursors", font=f_sub, fill=(*SLATE, 255))
     draw.rounded_rectangle([nx0 + 24, ny0 + 114, nx1 - 24, ny0 + 120], radius=3, fill=(*RAISED, 255))
     draw.rounded_rectangle([nx0 + 24, ny0 + 114, nx0 + 290, ny0 + 120], radius=3, fill=(*AMBER, 255))
     draw.rounded_rectangle([nx1 - 96, ny0 + 20, nx1 - 22, ny0 + 42], radius=3, fill=(*EMERALD, 255))
