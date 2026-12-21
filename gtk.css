@@ -1,0 +1,54 @@
+/* Cathedral of Magic — GTK 3 & GTK 4 CarbonOLED Jewel-Tone Palette */
+@define-color background #050608;
+@define-color oled_black #000000;
+@define-color lead_shadow #0d0f14;
+@define-color obsidian_stone #151923;
+@define-color selection_blue #11283b;
+@define-color foreground #e8ecf2;
+@define-color bright_foreground #f5f7fb;
+@define-color lead_slate #7a8499;
+@define-color patronus_blue #38bdf8;
+@define-color patronus_deep #0ea5e9;
+@define-color snitch_amber #fbbf24;
+@define-color candle_amber #f59e0b;
+@define-color fawkes_crimson #dc2626;
+@define-color fawkes_bright #ef4444;
+@define-color basilisk_emerald #10b981;
+@define-color basilisk_bright #22c55e;
+
+@define-color window_bg_color @background;
+@define-color window_fg_color @foreground;
+@define-color view_bg_color @background;
+@define-color view_fg_color @foreground;
+@define-color sidebar_bg_color @oled_black;
+@define-color sidebar_fg_color @foreground;
+@define-color headerbar_bg_color @lead_shadow;
+@define-color headerbar_fg_color @bright_foreground;
+@define-color headerbar_border_color alpha(@patronus_blue, 0.40);
+@define-color card_bg_color @lead_shadow;
+@define-color card_fg_color @foreground;
+@define-color popover_bg_color @lead_shadow;
+@define-color popover_fg_color @foreground;
+@define-color dialog_bg_color @background;
+@define-color dialog_fg_color @foreground;
+
+@define-color accent_bg_color @patronus_blue;
+@define-color accent_fg_color @oled_black;
+@define-color accent_color @patronus_blue;
+@define-color destructive_bg_color @fawkes_crimson;
+@define-color destructive_fg_color @bright_foreground;
+@define-color success_bg_color @basilisk_emerald;
+@define-color success_fg_color @oled_black;
+@define-color warning_bg_color @snitch_amber;
+@define-color warning_fg_color @oled_black;
+@define-color error_bg_color @fawkes_bright;
+@define-color error_fg_color @bright_foreground;
+
+@define-color theme_fg_color @foreground;
+@define-color theme_text_color @foreground;
+@define-color theme_bg_color @background;
+@define-color theme_base_color @background;
+@define-color theme_selected_bg_color @selection_blue;
+@define-color theme_selected_fg_color @snitch_amber;
+@define-color insensitive_fg_color @lead_slate;
+@define-color borders alpha(@patronus_blue, 0.28);

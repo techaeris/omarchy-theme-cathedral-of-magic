@@ -1,0 +1,17 @@
+/* Cathedral of Magic — CarbonOLED Stained-Glass Waybar Palette */
+@define-color background #050608;
+@define-color surface #0d0f14;
+@define-color raised #151923;
+@define-color selection #11283b;
+@define-color foreground #e8ecf2;
+@define-color bright_foreground #f5f7fb;
+@define-color accent #38bdf8;
+@define-color accent_deep #0ea5e9;
+@define-color accent_secondary #fbbf24;
+@define-color amber_glow #f59e0b;
+@define-color crimson #dc2626;
+@define-color critical #ef4444;
+@define-color emerald #10b981;
+@define-color emerald_bright #22c55e;
+@define-color muted #7a8499;
+@define-color border #1e2533;

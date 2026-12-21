@@ -1,0 +1,212 @@
+/**
+ * @name Cathedral of Magic
+ * @description A Harry Potter Theme for Omarchy 4.6+ — CarbonOLED black (#050608) with stained-glass Patronus Blue (#38BDF8), Golden Snitch Amber (#FBBF24), Basilisk Emerald (#10B981), and Fawkes Crimson (#DC2626).
+ * @author Techaeris
+ * @version 1.0.0
+ */
+
+/* ============================================================================
+ * Cathedral of Magic — Self-Contained Omarchy Theme for Vencord / Vesktop / BetterDiscord
+ * Palette Source: colors.toml & shell.toml (Mode: Dark, CarbonOLED, Zero External @import)
+ * ============================================================================ */
+
+:root,
+.theme-dark,
+.theme-light,
+.visual-refresh,
+.visual-refresh.theme-dark,
+.visual-refresh.theme-light {
+  color-scheme: dark;
+
+  /* ── Omarchy Cathedral of Magic Palette Reference Tokens ───────────────── */
+  --omarchy-bg-primary: #050608;
+  --omarchy-bg-secondary: #0d0f14;
+  --omarchy-bg-tertiary: #000000;
+  --omarchy-bg-floating: #151923;
+  --omarchy-bg-selection: #11283b;
+
+  --omarchy-text-normal: #e8ecf2;
+  --omarchy-text-bright: #f5f7fb;
+  --omarchy-text-muted: #7a8499;
+  --omarchy-text-channels: #7a8499;
+
+  --omarchy-accent: #38bdf8;
+  --omarchy-accent-hover: #7dd3fc;
+  --omarchy-accent-active: #0ea5e9;
+  --omarchy-accent-secondary: #fbbf24;
+  --omarchy-accent-amber: #f59e0b;
+  --omarchy-accent-text: #000000;
+
+  --omarchy-positive: #10b981;
+  --omarchy-warning: #fbbf24;
+  --omarchy-danger: #ef4444;
+  --omarchy-crimson: #dc2626;
+
+  --omarchy-border-subtle: rgba(232, 236, 242, 0.08);
+  --omarchy-border-normal: rgba(56, 189, 248, 0.28);
+  --omarchy-border-strong: rgba(251, 191, 36, 0.55);
+
+  /* ── Surfaces & Backgrounds ────────────────────────────────────────────── */
+  --background-primary: #050608;
+  --bg-base-primary: #050608;
+  --background-base-low: #050608;
+  --chat-background-default: #050608;
+  --bg-overlay-chat: #050608;
+  --bg-overlay-home: #050608;
+  --home-background: #050608;
+
+  --background-secondary: #0d0f14;
+  --background-secondary-alt: #0d0f14;
+  --bg-base-secondary: #0d0f14;
+  --background-base-lower: #0d0f14;
+  --bg-overlay-2: #0d0f14;
+  --bg-overlay-app-frame: #000000;
+
+  --background-tertiary: #000000;
+  --bg-base-tertiary: #000000;
+  --background-base-lowest: #000000;
+  --bg-overlay-3: #000000;
+  --bg-mod-faint: rgba(21, 25, 35, 0.48);
+  --bg-mod-subtle: rgba(21, 25, 35, 0.72);
+  --bg-mod-normal: rgba(21, 25, 35, 0.88);
+  --bg-mod-strong: #151923;
+
+  --background-floating: #0d0f14;
+  --bg-surface-raised: #151923;
+  --bg-surface-overlay: #0d0f14;
+  --bg-overlay-floating: #0d0f14;
+  --background-surface-high: #151923;
+  --background-surface-higher: #151923;
+  --background-surface-highest: #11283b;
+  --background-nested-floating: #050608;
+  --background-accent: #11283b;
+
+  --modal-background: #050608;
+  --modal-footer-background: #0d0f14;
+  --card-primary-bg: #0d0f14;
+  --card-secondary-bg: #050608;
+  --autocomplete-bg: #0d0f14;
+
+  --channeltextarea-background: #0d0f14;
+  --input-background: #000000;
+  --input-border: rgba(56, 189, 248, 0.35);
+  --search-popout-option-fade: linear-gradient(90deg, transparent, #0d0f14 80%);
+  --search-popout-option-fade-hover: linear-gradient(90deg, transparent, #11283b 80%);
+
+  /* ── Interactive Modifiers & Message Highlights ────────────────────────── */
+  --background-modifier-hover: rgba(56, 189, 248, 0.08);
+  --background-modifier-active: rgba(251, 191, 36, 0.10);
+  --background-modifier-selected: rgba(17, 40, 59, 0.94);
+  --background-modifier-accent: rgba(56, 189, 248, 0.25);
+
+  --background-message-hover: rgba(232, 236, 242, 0.03);
+  --background-mentioned: rgba(251, 191, 36, 0.09);
+  --background-mentioned-hover: rgba(251, 191, 36, 0.15);
+  --background-message-highlight: rgba(56, 189, 248, 0.10);
+  --background-message-highlight-hover: rgba(56, 189, 248, 0.18);
+  --background-message-automod: rgba(220, 38, 38, 0.24);
+  --background-message-automod-hover: rgba(220, 38, 38, 0.36);
+
+  /* ── Typography & Icons ────────────────────────────────────────────────── */
+  --text-normal: #e8ecf2;
+  --text-default: #e8ecf2;
+  --text-primary: #e8ecf2;
+  --header-primary: #f5f7fb;
+  --header-secondary: #7a8499;
+  --text-secondary: #7a8499;
+  --text-muted: #7a8499;
+  --text-link: #38bdf8;
+  --text-link-low-saturation: #0ea5e9;
+  --text-positive: #10b981;
+  --text-warning: #fbbf24;
+  --text-danger: #f87171;
+  --text-brand: #38bdf8;
+
+  --channels-default: #7a8499;
+  --channel-icon: #7a8499;
+  --channel-text-area-placeholder: #7a8499;
+
+  --interactive-normal: #e8ecf2;
+  --interactive-hover: #f5f7fb;
+  --interactive-active: #38bdf8;
+  --interactive-muted: #4b5568;
+
+  /* ── Brand & Status Tokens ─────────────────────────────────────────────── */
+  --brand-experiment: #38bdf8;
+  --brand-experiment-500: #38bdf8;
+  --brand-experiment-560: #0ea5e9;
+  --brand-experiment-600: #0284c7;
+  --brand-500: #38bdf8;
+  --brand-560: #0ea5e9;
+  --brand-600: #0284c7;
+
+  --control-brand-foreground: #38bdf8;
+  --control-brand-foreground-new: #38bdf8;
+  --mention-foreground: #fbbf24;
+  --mention-background: rgba(17, 40, 59, 0.85);
+
+  --status-positive: #10b981;
+  --status-positive-background: #10b981;
+  --status-positive-text: #000000;
+  --status-warning: #fbbf24;
+  --status-warning-background: #fbbf24;
+  --status-warning-text: #000000;
+  --status-danger: #ef4444;
+  --status-danger-background: #dc2626;
+  --status-danger-text: #f5f7fb;
+
+  /* ── Buttons ───────────────────────────────────────────────────────────── */
+  --button-filled-brand-background: #38bdf8;
+  --button-filled-brand-background-hover: #7dd3fc;
+  --button-filled-brand-background-active: #0ea5e9;
+  --button-filled-brand-text: #000000;
+  --button-secondary-background: #151923;
+  --button-secondary-background-hover: #11283b;
+  --button-secondary-background-active: #1c3a54;
+  --button-danger-background: #dc2626;
+  --button-danger-background-hover: #ef4444;
+
+  /* ── Borders, Scrollbars & Code Blocks ─────────────────────────────────── */
+  --border-subtle: rgba(56, 189, 248, 0.18);
+  --border-normal: rgba(56, 189, 248, 0.34);
+  --border-strong: rgba(251, 191, 36, 0.62);
+  --border-faint: rgba(232, 236, 242, 0.08);
+  --focus-primary: #fbbf24;
+
+  --scrollbar-thin-thumb: #151923;
+  --scrollbar-thin-track: transparent;
+  --scrollbar-auto-thumb: #151923;
+  --scrollbar-auto-track: #050608;
+  --scrollbar-auto-scrollbar-color-thumb: #151923;
+  --scrollbar-auto-scrollbar-color-track: #050608;
+
+  --info-warning-foreground: #fbbf24;
+  --info-danger-foreground: #f87171;
+  --info-help-foreground: #7dd3fc;
+  --info-positive-foreground: #10b981;
+}
+
+button[class*="lookFilled"][class*="colorBrand"],
+button[class*="filledBrand"] {
+  background-color: #38bdf8 !important;
+  color: #000000 !important;
+  font-weight: 700 !important;
+}
+
+code,
+pre,
+.hljs,
+[class*="codeContainer"] {
+  background-color: #000000 !important;
+  border-color: rgba(56, 189, 248, 0.32) !important;
+  color: #e8ecf2 !important;
+}
+
+[class*="mentioned"]::before {
+  background-color: #fbbf24 !important;
+}
+
+::selection {
+  background-color: #11283b;
+  color: #fbbf24;
+}

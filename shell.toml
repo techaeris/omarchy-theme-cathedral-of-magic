@@ -1,0 +1,128 @@
+# Cathedral of Magic (`cathedral-of-magic`) — Omarchy 4.6 Shell Theme
+# Drives the Bar, Launcher (Walker), Menus, Notifications (Mako), Polkit, Lockscreen & OSD.
+# CarbonOLED Black (#050608 / #000000), Lead Came Shadow (#0d0f14), Frosted Parchment (#e8ecf2),
+# Patronus Blue (#38bdf8 / #0ea5e9) primary accent, Golden Snitch Amber (#fbbf24 / #f59e0b)
+# secondary accent, Basilisk Emerald (#10b981) success, and Fawkes Crimson (#dc2626 / #ef4444) alerts.
+
+[bar]
+background       = "#050608"
+background-alpha = 0.96
+text             = "#e8ecf2"
+active           = "#38bdf8"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "rgba(38bdf8ee) rgba(fbbf24ee) 45deg"
+active-border-foreground = "rgba(38bdf8ee) rgba(0ea5e9ee) 45deg"
+
+[controls]
+normal-color        = "#e8ecf2"
+normal-fill-alpha   = 0.05
+normal-border       = "#1e2533"
+normal-border-width = 1
+normal-border-alpha = 0.88
+
+hover-cursor-color        = "#f5f7fb"
+hover-cursor-fill-alpha   = 0.11
+hover-cursor-border       = "#fbbf24"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.86
+
+focus-color        = "#38bdf8"
+focus-fill-alpha   = 0.14
+focus-border       = "#38bdf8"
+focus-border-width = 1
+focus-border-alpha = 0.94
+
+selected-color        = "#11283b"
+selected-fill-alpha   = 0.94
+selected-border       = "#38bdf8"
+selected-border-width = 1
+selected-border-alpha = 0.92
+
+pressed-fill-alpha   = 0.24
+selection-fill-alpha = 0.52
+
+[popups]
+background       = "#050608"
+background-alpha = 0.97
+text             = "#e8ecf2"
+border           = "hyprland.active-border"
+border-alpha     = 0.96
+
+[tooltip]
+background       = "#000000"
+background-alpha = 0.98
+text             = "#f5f7fb"
+border           = "hyprland.active-border-foreground"
+border-alpha     = 0.92
+
+[notifications]
+background       = "#0d0f14"
+background-alpha = 0.97
+text             = "#e8ecf2"
+border           = "hyprland.active-border"
+border-alpha     = 0.95
+countdown        = "#fbbf24"
+
+[launcher]
+background                = "#050608"
+background-alpha          = 0.97
+text                      = "#e8ecf2"
+border                    = "hyprland.active-border"
+border-alpha              = 0.98
+scrim                     = "#000000"
+scrim-alpha               = 0.84
+selected-background       = "#11283b"
+selected-background-alpha = 0.95
+selected-text             = "#fbbf24"
+selected-border           = "#38bdf8"
+selected-border-alpha     = 0.94
+
+[menu]
+background                = "#050608"
+background-alpha          = 0.97
+text                      = "#e8ecf2"
+border                    = "hyprland.active-border-foreground"
+border-alpha              = 0.95
+scrim                     = "#000000"
+scrim-alpha               = 0.84
+selected-background       = "#11283b"
+selected-background-alpha = 0.95
+selected-text             = "#f5f7fb"
+selected-border           = "#fbbf24"
+selected-border-alpha     = 0.90
+
+[polkit]
+background       = "#050608"
+background-alpha = 0.98
+text             = "#e8ecf2"
+text-error       = "#f87171"
+border           = "hyprland.active-border"
+border-error     = "#dc2626"
+border-alpha     = 0.96
+scrim            = "#000000"
+scrim-alpha      = 0.86
+accent           = "#38bdf8"
+
+[lock]
+background       = "#050608"
+background-alpha = 0.93
+text             = "#f5f7fb"
+placeholder      = "#7a8499"
+text-error       = "#f87171"
+border           = "rgba(38bdf8ee) rgba(fbbf24ee) 45deg"
+border-active    = "hyprland.active-border"
+border-error     = "#dc2626"
+border-alpha     = 0.96
+selection        = "#38bdf8"
+selection-alpha  = 0.36
+
+[image-picker]
+text                    = "#e8ecf2"
+selected-border         = "#fbbf24"
+selected-border-alpha   = 1.0
+unselected-border       = "#1e2533"
+unselected-border-alpha = 0.85

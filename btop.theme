@@ -1,0 +1,98 @@
+# Cathedral of Magic — btop Theme (CarbonOLED Stained-Glass Jewel Tones)
+# CarbonOLED Black (#050608), Lead Came Shadow (#0d0f14), Patronus Blue (#38bdf8 / #0ea5e9),
+# Golden Snitch Amber (#fbbf24 / #f59e0b), Gryffindor Crimson (#dc2626 / #ef4444),
+# Slytherin Emerald (#10b981 / #22c55e), Frosted Parchment (#e8ecf2), Lead Slate (#7a8499).
+
+# Main background
+theme[main_bg]="#050608"
+
+# Main text color
+theme[main_fg]="#e8ecf2"
+
+# Title color for boxes
+theme[title]="#38bdf8"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#fbbf24"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#11283b"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#fbbf24"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#7a8499"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#f5f7fb"
+
+# Background color of the percentage meters
+theme[meter_bg]="#0d0f14"
+
+# Misc colors for processes box
+theme[proc_misc]="#7dd3fc"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#38bdf8"
+theme[mem_box]="#fbbf24"
+theme[net_box]="#10b981"
+theme[proc_box]="#7a8499"
+
+# Box divider line and small boxes line color
+theme[div_line]="#1e2533"
+
+# Temperature graph color (Patronus Blue -> Candlelight Amber -> Gryffindor Crimson)
+theme[temp_start]="#38bdf8"
+theme[temp_mid]="#fbbf24"
+theme[temp_end]="#dc2626"
+
+# CPU graph colors (Deep Patronus -> Patronus Blue -> Golden Snitch Amber)
+theme[cpu_start]="#0ea5e9"
+theme[cpu_mid]="#38bdf8"
+theme[cpu_end]="#fbbf24"
+
+# Mem/Disk free meter (Deep Patronus -> Slytherin Emerald -> Bright Emerald)
+theme[free_start]="#0ea5e9"
+theme[free_mid]="#10b981"
+theme[free_end]="#22c55e"
+
+# Mem/Disk cached meter (Astral Lavender -> Patronus Blue -> Moonlight Cyan)
+theme[cached_start]="#a78bfa"
+theme[cached_mid]="#38bdf8"
+theme[cached_end]="#7dd3fc"
+
+# Mem/Disk available meter (Patronus Blue -> Candlelight Amber -> Golden Snitch)
+theme[available_start]="#38bdf8"
+theme[available_mid]="#f59e0b"
+theme[available_end]="#fbbf24"
+
+# Mem/Disk used meter (Candlelight Amber -> Golden Snitch -> Gryffindor Crimson)
+theme[used_start]="#f59e0b"
+theme[used_mid]="#fbbf24"
+theme[used_end]="#dc2626"
+
+# Download graph colors (Deep Patronus -> Patronus Blue -> Bright Moonlight)
+theme[download_start]="#0ea5e9"
+theme[download_mid]="#38bdf8"
+theme[download_end]="#7dd3fc"
+
+# Upload graph colors (Candlelight Amber -> Golden Snitch -> Bright Gold)
+theme[upload_start]="#f59e0b"
+theme[upload_mid]="#fbbf24"
+theme[upload_end]="#fde047"
+
+# Process box color gradient
+theme[process_start]="#38bdf8"
+theme[process_mid]="#fbbf24"
+theme[process_end]="#ef4444"
+
+# Graph gradient colors (CarbonOLED -> Lead Shadow -> Patronus -> Emerald -> Amber -> Crimson)
+theme[gradient_color_0]="#000000"
+theme[gradient_color_1]="#0d0f14"
+theme[gradient_color_2]="#11283b"
+theme[gradient_color_3]="#0ea5e9"
+theme[gradient_color_4]="#38bdf8"
+theme[gradient_color_5]="#10b981"
+theme[gradient_color_6]="#fbbf24"
+theme[gradient_color_7]="#dc2626"

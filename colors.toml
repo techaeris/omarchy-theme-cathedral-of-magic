@@ -1,0 +1,83 @@
+# Cathedral of Magic (`cathedral-of-magic`) — A Harry Potter Theme
+# Omarchy 4.6+ Dark Theme Palette (OLED-First Jewel Tones)
+# Built natively on Omarchy 4.6's colors.toml template engine • built by TECHAERIS
+# Source Stained-Glass Artwork by @ItsDone2000
+#
+# Core Palette:
+#   Canvas / Surfaces: CarbonOLED Black (#050608), True OLED Black (#000000),
+#                      Lead Came Shadow (#0d0f14), Raised Obsidian Stone (#151923)
+#   Typography / Ink:  Frosted Parchment (#e8ecf2), Bright Ink (#f5f7fb), Lead Slate (#7a8499)
+#   Primary Accent:    Patronus / Moonlight Blue (#38bdf8 / #0ea5e9)
+#   Secondary Accent:  Golden Snitch / Candlelight Amber (#fbbf24 / #f59e0b)
+#   Gryffindor Alert:  Fawkes Crimson (#dc2626 / #ef4444)
+#   Slytherin Success: Basilisk Emerald (#10b981 / #22c55e)
+
+mode = "dark"
+
+# Core Accents & Surfaces
+accent = "#38bdf8"
+accent_secondary = "#fbbf24"
+icon_mark = "#38bdf8"
+cursor = "#38bdf8"
+selection = "#11283b"
+selection_background = "#11283b"
+selection_foreground = "#f5f7fb"
+muted = "#7a8499"
+
+# Boot Splash & Login Accents
+splash_accent = "#38bdf8"
+splash_foreground = "#e8ecf2"
+
+# Backgrounds (True OLED Black & Lead Came Shadow)
+background = "#050608"
+dark_surface = "#000000"
+dark_background = "#000000"
+darker_background = "#000000"
+lighter_background = "#0d0f14"
+
+# Foregrounds (Frosted Parchment — 17.3:1 WCAG AAA on #050608)
+foreground = "#e8ecf2"
+dark_foreground = "#7a8499"
+light_foreground = "#f0f4fa"
+bright_foreground = "#f5f7fb"
+
+# Hyprland & Shell Active/Inactive Borders
+# Active: Patronus Blue -> Golden Snitch Amber (45deg)
+# Inactive: Subtle Lead Came Obsidian
+hyprland_active_border = "rgba(38bdf8ee) rgba(fbbf24ee) 45deg"
+hyprland_inactive_border = "rgba(1b2130cc)"
+
+# Semantic Colors (OLED Jewel-Tone Stained Glass — verified on #050608)
+red = "#ef4444"
+green = "#10b981"
+yellow = "#fbbf24"
+orange = "#f59e0b"
+blue = "#38bdf8"
+magenta = "#a78bfa"
+cyan = "#0ea5e9"
+brown = "#b47b38"
+
+bright_red = "#f87171"
+bright_green = "#22c55e"
+bright_yellow = "#fde047"
+bright_blue = "#7dd3fc"
+bright_magenta = "#c4b5fd"
+bright_cyan = "#38bdf8"
+
+# Standard 16-Color ANSI Palette (Cathedral of Magic Specification)
+color0 = "#050608"
+color1 = "#ef4444"
+color2 = "#10b981"
+color3 = "#fbbf24"
+color4 = "#38bdf8"
+color5 = "#a78bfa"
+color6 = "#0ea5e9"
+color7 = "#e8ecf2"
+color8 = "#1c2230"
+color9 = "#f87171"
+color10 = "#22c55e"
+color11 = "#fde047"
+color12 = "#7dd3fc"
+color13 = "#c4b5fd"
+color14 = "#38bdf8"
+color15 = "#f5f7fb"

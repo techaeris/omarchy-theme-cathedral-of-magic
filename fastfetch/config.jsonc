@@ -1,0 +1,113 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "file",
+    "source": "~/.config/fastfetch/cathedral-of-magic.txt",
+    "color": {
+      "1": "38;2;56;189;248",
+      "2": "38;2;251;191;36",
+      "3": "38;2;16;185;129",
+      "4": "38;2;220;38;38",
+      "5": "38;2;232;236;242",
+      "6": "38;2;122;132;153"
+    },
+    "padding": {
+      "top": 1,
+      "right": 3,
+      "left": 1
+    }
+  },
+  "display": {
+    "separator": "  ",
+    "disableLinewrap": true
+  },
+  "modules": [
+    "break",
+    {
+      "type": "custom",
+      "format": "\u001b[1;38;2;56;189;248mCATHEDRAL OF MAGIC\u001b[0m \u001b[38;2;122;132;153m//\u001b[0m \u001b[1;38;2;251;191;36mA HARRY POTTER THEME\u001b[0m \u001b[38;2;122;132;153m•\u001b[0m \u001b[38;2;16;185;129mLUMOS\u001b[0m"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;56;189;248m━━━━━━━━━━━━━━━━━━━\u001b[38;2;251;191;36m━━━━━━━━━━━━━━━━━━━\u001b[38;2;16;185;129m━━━━━━━━━━\u001b[38;2;220;38;38m━━━━━━━━\u001b[0m"
+    },
+    {
+      "type": "title",
+      "key": "󰀄 Wizard  ",
+      "keyColor": "38;2;56;189;248",
+      "format": "{user-name}@{host-name}"
+    },
+    {
+      "type": "os",
+      "key": "󰣇 Realm   ",
+      "keyColor": "38;2;232;236;242"
+    },
+    {
+      "type": "kernel",
+      "key": " Kernel  ",
+      "keyColor": "38;2;16;185;129"
+    },
+    {
+      "type": "uptime",
+      "key": "󱫐 Uptime  ",
+      "keyColor": "38;2;251;191;36"
+    },
+    {
+      "type": "packages",
+      "key": "󰏖 Tomes   ",
+      "keyColor": "38;2;56;189;248"
+    },
+    {
+      "type": "wm",
+      "key": " WM      ",
+      "keyColor": "38;2;251;191;36"
+    },
+    {
+      "type": "terminal",
+      "key": " Term    ",
+      "keyColor": "38;2;16;185;129"
+    },
+    {
+      "type": "terminalfont",
+      "key": " Font    ",
+      "keyColor": "38;2;232;236;242"
+    },
+    {
+      "type": "cpu",
+      "key": " CPU     ",
+      "keyColor": "38;2;56;189;248",
+      "format": "{name}"
+    },
+    {
+      "type": "gpu",
+      "key": " GPU     ",
+      "keyColor": "38;2;251;191;36",
+      "format": "{name}"
+    },
+    {
+      "type": "display",
+      "key": "󱄄 Window  ",
+      "keyColor": "38;2;16;185;129"
+    },
+    {
+      "type": "memory",
+      "key": " Memory  ",
+      "keyColor": "38;2;251;191;36"
+    },
+    {
+      "type": "disk",
+      "key": "󰋊 Vault   ",
+      "keyColor": "38;2;220;38;38",
+      "folders": "/"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;122;132;153m────────────────────────────────────────────────────────\u001b[0m"
+    },
+    {
+      "type": "colors",
+      "symbol": "square"
+    },
+    "break"
+  ]
+}

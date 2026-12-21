@@ -1,0 +1,21 @@
+# Cathedral of Magic — Custom Strata File Manager Dark Palette
+# CarbonOLED Black (#050608), Patronus Blue (#38bdf8), Golden Snitch Amber (#fbbf24),
+# Basilisk Emerald (#10b981), and Fawkes Crimson (#dc2626 / #ef4444).
+
+[[themes]]
+id = "cathedral-of-magic"
+name = "Cathedral of Magic"
+background = "#050608"
+surface = "#0d0f14"
+text = "#e8ecf2"
+accent = "#38bdf8"
+danger = "#ef4444"
+muted = "#151923"
+highlight = "#11283b"
+border = "#1e2533"
+dim_text = "#7a8499"
+syntax_keyword = "#fbbf24"
+syntax_string = "#10b981"
+syntax_constant = "#7dd3fc"
+syntax_type = "#38bdf8"
+syntax_preprocessor = "#a78bfa"
